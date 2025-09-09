@@ -1,0 +1,140 @@
+
+
+
+.resault{
+  display: flex; 
+  justify-content:start; 
+  align-items: center;
+   width: 1440px;
+  height: 100%;
+  background-image:url("https://avataras.ru/upload/001/u152/a/c/ac2b5401.gif") ;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin:0  auto;
+}
+.fatima{
+    width:300px ;
+    height:350px ;
+   border-radius: 10px;
+    
+    background-color:#fff;
+    
+}
+.fatima img{
+    width:300px ;
+    height: 200px;
+    border-radius:10px ;
+    position: relative;
+}
+.card{
+    display: flex;
+    justify-content:space-around ;
+}
+
+
+.card2{
+    display: flex;
+    justify-content:space-around ;
+}
+
+.update{
+    width: 90px;
+    height: 50px;
+    background-color: rgb(23, 150, 9);
+    color:#fff ;
+    border-radius: 10px;
+}
+.delete{
+    width: 90px;
+    height: 50px;
+    background-color: red;
+    color:#fff ;
+     border-radius: 10px;
+}
+/* dfghjkgfhdgsfzfghjkljhkjfhgdghjkkkjf */
+.resault1{
+  display: flex; 
+  justify-content:start; 
+  align-items: center;
+   width: 1440px;
+  height: 100%;
+   background-image:url("https://i.gifer.com/Q81w.gif") ;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin:0  auto;
+}
+.fatima1{
+    width:300px ;
+    height:320px ;
+   border-radius: 10px;
+    
+    background-image: url("https://i.gifer.com/embedded/download/2I3c.gif");
+    position: relative;
+}
+.fatima1:hover{
+    width:310px ;
+    height:330px ;
+   border-radius: 15px;
+    
+    background-image: url("https://i.gifer.com/embedded/download/2I3c.gif");
+  
+}
+.fatima1 img{
+    width:300px ;
+    height: 200px;
+    border-radius:10px ;
+    background-image: url("https://filmbodega.com/wp-content/uploads/2022/01/23-Elements-GIF.gif");
+   
+   
+}
+.fatima1 img:hover{
+    width:310px ;
+    height: 210px;
+    border-radius:10px ;
+    background-image: url("https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExcG9rcDJzNGNnZWNsam1qd3JhOWI4NTgyODV0NHI2Z2R4Z3g5bGIweCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2SYpZ92iLQsF6QZl5u/giphy.webp");
+   
+   
+}
+.card1{
+    display: flex;
+    justify-content:space-around ;
+    background-image:url("https://i.gifer.com/embedded/download/2I3c.gif") ;
+    border-radius: 18px;
+    color: brown;
+}
+
+
+.card4{
+    display: flex;
+    justify-content:center ;
+}
+
+.update{
+    width: 200px;
+    height: 40px;
+    background-image: url("https://i.pinimg.com/originals/13/a1/5f/13a15f2fb4f8284f4bd35d223973c6dd.gif");
+    color:#fff ;
+    border-radius: 10px;
+}
+.update:hover{
+    width: 210px;
+    height: 50px;
+    background-image: url("https://cs8.pikabu.ru/post_img/2017/03/14/12/1489524769136642402.gif");
+    color:#fff ;
+    border-radius: 10px;
+}
+.robia{
+   
+   width: 40px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height:40px ;
+   border-radius: 25px; 
+    border: 1px solid red;
+   position: absolute;
+ top: 39px;
+ left: 15px;
+ text-align:center ;
+ background-image: url("https://img1.picmix.com/output/stamp/normal/5/2/7/9/679725_54700.gif") ;
+}
